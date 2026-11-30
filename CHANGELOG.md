@@ -4,7 +4,7 @@
 ~~**Note:** The status of PACE OCI LandVI [*and now the Chlorophyll-a*] updates can be tracked using the following [calendar](https://bit.ly/pace_oci_8d_cal).~~
 
 ## Updates: 30.11.2026
-1. The PACE OCI monthly composites have still not been updated after August 2026. We will continue monitoring this.
+1. The PACE OCI monthly composites have still not been updated after **August 2026**. We will continue monitoring this.
 
 <img width="1210" height="631" alt="image" src="https://github.com/user-attachments/assets/d8ba5a93-1d24-4e5b-b78b-a58e51f55700" />
 
