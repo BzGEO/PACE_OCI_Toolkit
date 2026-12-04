@@ -21,6 +21,9 @@
 
 1. Today (**6 Nov. 2026**), along w/ Morgaine McKibben (PACE Mission Applications Lead) and Skye Caplan (PACE Terrestrial Product lead) of NASA Goddard Space Flight Center, we are supporting a **pre-AmeriGEO Week 2026 [webinar](https://nasaevents.webex.com/webappng/sites/nasaevents/webinar/webinarSeries/register/3f487a83068147c8a71b30b57b1610a3) on PACE**. The webinar has been recorded and is now available online: https://www.youtube.com/watch?v=VaMqTJ2X57w. (*You can also see the [recording](https://www.youtube.com/watch?v=nOXNXBQR3cw) of the PACE webinar from **AmeriGEO Week 2025**.*)
 
+<img width="1219" height="694" alt="image" src="https://github.com/user-attachments/assets/dce48344-e2c3-4ec8-956a-95e36019f051" />
+
+
 > [!TIP]
 > *Attending the webinar?* To register for GEE / register your cloud project: https://github.com/BzGEO/GEE_resources. To add the repo to your GEE account: [bit.ly/gee_repo_pace_oci](https://bit.ly/gee_repo_pace_oci).
 
