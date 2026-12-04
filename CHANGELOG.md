@@ -23,7 +23,6 @@
 
 <img width="1219" height="694" alt="image" src="https://github.com/user-attachments/assets/dce48344-e2c3-4ec8-956a-95e36019f051" />
 
-
 > [!TIP]
 > *Attending the webinar?* To register for GEE / register your cloud project: https://github.com/BzGEO/GEE_resources. To add the repo to your GEE account: [bit.ly/gee_repo_pace_oci](https://bit.ly/gee_repo_pace_oci).
 
