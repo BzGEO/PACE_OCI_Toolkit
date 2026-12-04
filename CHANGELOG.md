@@ -4,7 +4,7 @@
 ~~**Note:** The status of PACE OCI LandVI [*and now the Chlorophyll-a*] updates can be tracked using the following [calendar](https://bit.ly/pace_oci_8d_cal).~~
 
 ## Updates: 04.12.2026
-1. I will be giving a presentation on the PACE OCI Toolkit at the Google booth at the American Geophysical Union (AGU) fall meeting next week, on Thu. 10 Dec. 2026, at 10:30-11:00 am PST.
+1. I will be giving a presentation on the PACE OCI Toolkit at the Google booth at the [American Geophysical Union (AGU) fall meeting](https://www.agu.org/annual-meeting) next week, on Thu. 10 Dec. 2026, at 10:30-11:00 am PST.
 
 ## Updates: 30.11.2026
 1. The PACE OCI monthly composites have still not been updated after **August 2026**. We will continue monitoring this.
