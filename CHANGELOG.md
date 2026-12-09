@@ -4,7 +4,7 @@
 ~~**Note:** The status of PACE OCI LandVI [*and now the Chlorophyll-a*] updates can be tracked using the following [calendar](https://bit.ly/pace_oci_8d_cal).~~
 
 ## Updates: 05.12.2026
-1. I need to follow up regarding the lack of monthly surface reflectance and land VI composites since August 2026. September, October, and November are now pending.
+1. I need to follow up regarding the lack of monthly surface reflectance and land VI composites since August 2026. September, October, and November are now pending. This is still TBD.
 
 ## Updates: 04.12.2026
 1. I will be giving a presentation on the PACE OCI Toolkit at the Google booth at the [American Geophysical Union (AGU) fall meeting](https://www.agu.org/annual-meeting) next week, on **Thu. 10 Dec. 2026**, at 10:30-11:00 am PST.
