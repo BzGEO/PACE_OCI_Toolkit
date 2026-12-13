@@ -6,6 +6,8 @@
 ## Updates: 10.12.2026
 1. Here is the link to the [PACE OCI Toolkit](https://github.com/BzGEO/PACE_OCI_Toolkit) presentation I delivered *today* at the Google booth at [**AGU 2026**](https://www.agu.org/annual-meeting): https://bit.ly/PACE_OCI_TK_AGU2026.
 
+<img width="1932" height="1098" alt="image" src="https://github.com/user-attachments/assets/45642a05-8ad5-4d9b-9b7b-4739c56edf90" />
+
 ## Updates: 05.12.2026
 1. I need to follow up regarding the lack of monthly surface reflectance and land VI composites since August 2026. September, October, and November are now pending. This is still TBD.
 
