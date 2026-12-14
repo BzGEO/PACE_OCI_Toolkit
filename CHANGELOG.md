@@ -9,7 +9,7 @@
 <img width="1932" height="1098" alt="image" src="https://github.com/user-attachments/assets/45642a05-8ad5-4d9b-9b7b-4739c56edf90" />
 
 ## Updates: 05.12.2026
-1. I need to follow up regarding the lack of monthly surface reflectance and land VI composites since August 2026. September, October, and November are now pending. This is still TBD.
+1. I need to follow up regarding the lack of monthly surface reflectance and land VI composites since August 2026. September, October, and November are now pending. This is *still* TBD as of 14.12.2026.
 
 ## Updates: 04.12.2026
 1. I will be giving a presentation on the PACE OCI Toolkit at the Google booth at the [American Geophysical Union (AGU) fall meeting](https://www.agu.org/annual-meeting) next week, on **Thu. 10 Dec. 2026**, at 10:30-11:00 am PST.
