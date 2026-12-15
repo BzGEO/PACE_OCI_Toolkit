@@ -3,6 +3,9 @@
 
 ~~**Note:** The status of PACE OCI LandVI [*and now the Chlorophyll-a*] updates can be tracked using the following [calendar](https://bit.ly/pace_oci_8d_cal).~~
 
+## Updates: 14.12.2026
+1. This Wed. 16 Dec. 2026, Dr. Bingqing Liu of Florida State University will present to the EMIT VSWIR community on "Aquatic applications using EMIT: algorithms, notebooks, and related products."
+
 ## Updates: 10.12.2026
 1. Here is the link to the [PACE OCI Toolkit](https://github.com/BzGEO/PACE_OCI_Toolkit) presentation I delivered *today* at the Google booth at [**AGU 2026**](https://www.agu.org/annual-meeting): https://bit.ly/PACE_OCI_TK_AGU2026.
 
