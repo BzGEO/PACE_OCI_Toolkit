@@ -3,6 +3,9 @@
 
 ~~**Note:** The status of PACE OCI LandVI [*and now the Chlorophyll-a*] updates can be tracked using the following [calendar](https://bit.ly/pace_oci_8d_cal).~~
 
+## Updates: 18.12.2026
+1. The PACE Land data User Group (PLUG) meeting was held yesterday. The recording of the event is now available online: https://www.youtube.com/watch?v=_1Wm4gt88Co.
+
 ## Updates: 14.12.2026
 1. This Wed. 16 Dec. 2026, Dr. Bingqing Liu of Florida State University will present to the EMIT VSWIR community on "*Aquatic applications using EMIT: algorithms, notebooks, and related products*."
 
