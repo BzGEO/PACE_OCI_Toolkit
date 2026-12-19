@@ -5,7 +5,7 @@
 
 ## Updates: 18.12.2026
 1. The PACE Land data User Group (PLUG) meeting was held yesterday. The recording of the event is now available online: https://www.youtube.com/watch?v=_1Wm4gt88Co.
-2. The PACE OCI September 2026 and October 2026 LandVI and surface reflectance data are now available.
+2. The PACE OCI September 2026 and October 2026 LandVI and surface reflectance data are now available. TBD: Integration of that data into GEE.
 
 ## Updates: 14.12.2026
 1. This Wed. 16 Dec. 2026, Dr. Bingqing Liu of Florida State University will present to the EMIT VSWIR community on "*Aquatic applications using EMIT: algorithms, notebooks, and related products*."
